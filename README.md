@@ -104,6 +104,23 @@ For skills only: `npx skills add legaldatahunter/skills -a antigravity`. To add 
 {"mcpServers": {"legal-data-hunter": {"serverUrl": "https://legaldatahunter.com/mcp"}}}
 ```
 
+### Agent Foundation (a13n)
+
+Legal Data Hunter is available as a built-in remote MCP preset in [Agent Foundation (a13n)](https://a13n.dev/integrations/#legal-data-hunter). To add it via Harness UI YAML configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-legal-data-hunter
+name: Legal Data Hunter
+transport:
+  url: https://legaldatahunter.com/mcp
+  oauth:
+    registration: dcr
+```
+
+This connects the remote MCP server with OAuth. To install the skills separately, run `npx skills add legaldatahunter/skills`.
+
 ### Any agent
 
 ```bash
